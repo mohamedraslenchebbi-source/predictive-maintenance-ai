@@ -237,19 +237,25 @@ Open the local URL displayed in your terminal.
 
 ## Future Improvements
 
-- Real-time sensor data integration.
-- Time-series-based failure prediction.
-- Advanced anomaly detection.
-- Model monitoring and drift detection.
-- Deployment through a cloud platform.
-- Validation using real industrial operating data.
+- **Real Industrial Data Integration:** Validate the model using real-world industrial sensor measurements.
+- **Time-Series Modeling:** Explore temporal models such as LSTM and Transformer architectures for predictive failure analysis.
+- **Advanced Anomaly Detection:** Investigate unsupervised learning techniques for detecting abnormal machine behavior.
+- **Model Monitoring:** Implement data drift detection and continuous model performance evaluation.
+- **Cloud Deployment:** Improve scalability and accessibility through cloud-based deployment.
+- **Industrial Integration:** Explore integration with IoT platforms and industrial monitoring systems.
 
 ## Project Scope and Limitations
 
-This project is an educational and technical demonstration of an end-to-end predictive maintenance workflow. Its results are based on a synthetic benchmark dataset and should not be interpreted as evidence of performance on real industrial equipment.
+This project demonstrates an end-to-end Machine Learning workflow for predictive maintenance using the AI4I 2020 synthetic benchmark dataset.
 
-The system is not intended to replace industrial safety procedures or validated maintenance systems.
+**Key limitations:**
 
----
+- **Synthetic Dataset:** The dataset does not fully represent the complexity and variability of real industrial environments.
+- **Class Imbalance:** Machine failure observations represent only a small proportion of the dataset.
+- **Generalization:** Model performance on this benchmark does not guarantee equivalent performance on unseen industrial equipment.
+- **No Real-Time Integration:** Predictions currently rely on manually entered operating parameters rather than live sensor streams.
+- **Threshold Sensitivity:** The selected decision threshold is optimized for this experimental dataset and may require recalibration in practical applications.
+
+The system is intended for educational and technical demonstration purposes. It is not a certified industrial diagnostic tool and must not replace validated maintenance procedures or safety systems.
 
 **Developed as an AI and Machine Learning engineering portfolio project.**
