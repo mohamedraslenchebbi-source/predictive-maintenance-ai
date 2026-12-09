@@ -55,18 +55,15 @@ flowchart TD
 ```
 ## Key Features
 
-- Data exploration and statistical analysis.
-- Data preprocessing and feature engineering.
-- Comparison of Logistic Regression, Random Forest, and XGBoost.
-- Class imbalance consideration.
-- Decision-threshold optimization.
-- Machine failure probability prediction.
-- Machine risk classification: Low, Medium, and High.
-- Explainable AI using SHAP.
-- Interactive Streamlit monitoring dashboard.
-- Sensor analytics and visualizations.
-- Prediction history and CSV export.
-- Automated PDF analysis reports.
+- **Data Engineering:** Exploratory Data Analysis (EDA), data preprocessing, feature engineering, and stratified dataset splitting.
+- **Machine Learning:** Training and comparison of Logistic Regression, Random Forest, and XGBoost.
+- **Imbalanced Learning:** Analysis of class imbalance and evaluation using precision, recall, F1-score, and ROC-AUC.
+- **Threshold Optimization:** Validation-based decision threshold selection to improve failure detection.
+- **Predictive Analytics:** Machine failure probability estimation and Low, Medium, and High risk classification.
+- **Explainable AI:** SHAP-based global feature importance and local prediction explanations.
+- **Interactive Dashboard:** Streamlit-based industrial machine monitoring and failure risk assessment.
+- **Sensor Analytics:** Temperature, rotational speed, torque, and tool wear monitoring with interactive visualizations.
+- **Prediction Management:** Prediction history, CSV export, and automated PDF analysis reports.
 
 ## ⭐ Project Highlights
 
