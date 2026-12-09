@@ -8,7 +8,16 @@ An end-to-end Machine Learning project designed to predict potential industrial 
 ![Predictive Maintenance AI Dashboard](assets/dashboard-overview.png)
 
 ---
+### 📈 Model Performance
 
+**Evaluation Metrics & Confusion Matrix**
+
+![Model Performance Metrics](assets/model-performance-metrics.png)
+
+**ROC & Precision-Recall Curves**
+
+![Model Performance Curves](assets/model-performance-curves.png)
+---
 ## Project Overview
 
 Predictive maintenance aims to anticipate equipment failures before they occur, helping reduce unexpected downtime and improve maintenance planning.
