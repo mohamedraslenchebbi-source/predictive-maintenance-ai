@@ -6,7 +6,12 @@
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 ### Intelligent Industrial Machine Monitoring & Failure Prediction
 
-An end-to-end Machine Learning project designed to predict potential industrial machine failures using operating and sensor data. The project combines predictive modelling, explainable AI, interactive monitoring, and automated PDF reporting in a Streamlit dashboard (https://raslen-predictive-maintenance-ai.streamlit.app/).
+An end-to-end **Predictive Maintenance and Explainable AI** solution developed to anticipate industrial machine failures using sensor data and Machine Learning.
+
+Built with **Python, XGBoost, and SHAP**, the project combines model training, performance optimization, failure risk assessment, and interpretable predictions through an interactive **Streamlit dashboard**
+(https://raslen-predictive-maintenance-ai.streamlit.app/).
+
+The system provides actionable maintenance insights through sensor monitoring, risk classification, explainable predictions, and automated PDF reporting.
 
 ## 📊 Dashboard Preview
 
