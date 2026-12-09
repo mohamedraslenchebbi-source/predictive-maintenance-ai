@@ -208,7 +208,7 @@ predictive-maintenance-ai/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/mohamedraslenchebbi-source/predictive-maintenance-ai.git
 cd predictive-maintenance-ai
 ```
 
