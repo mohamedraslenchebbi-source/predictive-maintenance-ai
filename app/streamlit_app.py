@@ -253,20 +253,50 @@ st.sidebar.caption("Dataset: AI4I 2020 Predictive Maintenance")
 
 st.sidebar.divider()
 
+
+
 if st.sidebar.button("⬆️ Back to Top", use_container_width=True):
     st.components.v1.html(
         """
         <script>
-        const main = window.parent.document.querySelector(
-            '[data-testid="stMain"]'
-        );
-        if (main) {
-            main.scrollTo({top: 0, behavior: "smooth"});
+        const doc = window.parent.document;
+        const win = window.parent;
+
+        function scrollToTop() {
+            const elements = doc.querySelectorAll("*");
+
+            elements.forEach((element) => {
+                const style = win.getComputedStyle(element);
+
+                if (
+                    element.scrollHeight > element.clientHeight &&
+                    ["auto", "scroll"].includes(style.overflowY)
+                ) {
+                    element.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+                }
+            });
+
+            doc.documentElement.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+            doc.body.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
         }
+
+        win.requestAnimationFrame(scrollToTop);
         </script>
         """,
         height=0
     )
+
+
 st.title("⚙️ Predictive Maintenance AI")
 st.caption("INTELLIGENT INDUSTRIAL MACHINE MONITORING PLATFORM")
 
