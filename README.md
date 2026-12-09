@@ -35,7 +35,7 @@ Predictive maintenance aims to anticipate equipment failures before they occur, 
 This project implements a complete predictive maintenance pipeline using the **AI4I 2020 Predictive Maintenance Dataset**. Several classification algorithms are evaluated, and an XGBoost model is selected based on validation performance and decision-threshold optimization.
 ## 🏗️ Technical Architecture
 
-The project follows an end-to-end Machine Learning pipeline, from raw sensor data to real-time predictive maintenance monitoring.
+The project follows an end-to-end Machine Learning pipeline, from industrial sensor data processing to machine failure prediction and maintenance decision support.
 
 ```mermaid
 flowchart TD
@@ -86,7 +86,6 @@ flowchart TD
 
 **AI4I 2020 Predictive Maintenance Dataset**
 
-**AI4I 2020 Predictive Maintenance Dataset**
 
 The project uses the AI4I 2020 synthetic dataset, designed to demonstrate predictive maintenance applications in industrial environments.
 
@@ -147,7 +146,7 @@ The selected model is **XGBoost Classifier**.
 
 The selected decision threshold is **0.70**.
 
-The model achieved a recall of approximately 74.51%, meaning it identified about three-quarters of the actual failure cases in the test set.
+The model achieved a recall of 74.51%, correctly identifying 38 out of 51 actual failure cases in the test set.
 
 ## Explainable AI
 
