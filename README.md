@@ -1,7 +1,7 @@
 # Predictive Maintenance AI
 ### Intelligent Industrial Machine Monitoring & Failure Prediction
 
-An end-to-end Machine Learning project designed to predict potential industrial machine failures using operating and sensor data. The project combines predictive modelling, explainable AI, interactive monitoring, and automated PDF reporting in a Streamlit dashboard.
+An end-to-end Machine Learning project designed to predict potential industrial machine failures using operating and sensor data. The project combines predictive modelling, explainable AI, interactive monitoring, and automated PDF reporting in a Streamlit dashboard (https://raslen-predictive-maintenance-ai.streamlit.app/).
 
 ## 📊 Dashboard Preview
 
@@ -233,7 +233,7 @@ Launch the Streamlit application:
 streamlit run app/streamlit_app.py
 ```
 
-Open the local URL displayed in your terminal.
+Open the local URL displayed in your terminal : https://raslen-predictive-maintenance-ai.streamlit.app/
 
 ## Future Improvements
 
