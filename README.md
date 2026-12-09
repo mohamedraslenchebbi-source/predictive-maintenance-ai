@@ -3,6 +3,12 @@
 
 An end-to-end Machine Learning project designed to predict potential industrial machine failures using operating and sensor data. The project combines predictive modelling, explainable AI, interactive monitoring, and automated PDF reporting in a Streamlit dashboard.
 
+## 📊 Dashboard Preview
+
+![Predictive Maintenance AI Dashboard](assets/dashboard-overview.png)
+
+---
+
 ## Project Overview
 
 Predictive maintenance aims to anticipate equipment failures before they occur, helping reduce unexpected downtime and improve maintenance planning.
