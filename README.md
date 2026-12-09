@@ -1,0 +1,204 @@
+# Predictive Maintenance AI
+### Intelligent Industrial Machine Monitoring & Failure Prediction
+
+An end-to-end Machine Learning project designed to predict potential industrial machine failures using operating and sensor data. The project combines predictive modelling, explainable AI, interactive monitoring, and automated PDF reporting in a Streamlit dashboard.
+
+## Project Overview
+
+Predictive maintenance aims to anticipate equipment failures before they occur, helping reduce unexpected downtime and improve maintenance planning.
+
+This project implements a complete predictive maintenance pipeline using the **AI4I 2020 Predictive Maintenance Dataset**. Several classification algorithms are evaluated, and an XGBoost model is selected based on validation performance and decision-threshold optimization.
+
+## Key Features
+
+- Data exploration and statistical analysis.
+- Data preprocessing and feature engineering.
+- Comparison of Logistic Regression, Random Forest, and XGBoost.
+- Class imbalance consideration.
+- Decision-threshold optimization.
+- Machine failure probability prediction.
+- Machine risk classification: Low, Medium, and High.
+- Explainable AI using SHAP.
+- Interactive Streamlit monitoring dashboard.
+- Sensor analytics and visualizations.
+- Prediction history and CSV export.
+- Automated PDF analysis reports.
+
+## Dataset
+
+**AI4I 2020 Predictive Maintenance Dataset**
+
+- 10,000 observations.
+- 14 original columns.
+- Target variable: `Machine failure`.
+- Operating parameters include air temperature, process temperature, rotational speed, torque, and tool wear.
+- Machine type: L, M, and H.
+
+The dataset is synthetic and intended for research and demonstration. The system has not been validated for real industrial deployment.
+
+## Machine Learning Pipeline
+
+1. Data loading and exploratory data analysis.
+2. Data cleaning and feature selection.
+3. Stratified train-validation-test split (70% / 15% / 15%).
+4. Numerical scaling and categorical encoding.
+5. Model training and comparison.
+6. Validation-based threshold optimization.
+7. Final evaluation on the independent test set.
+8. Model serialization and dashboard integration.
+
+To prevent target leakage, failure-related component indicators were excluded from the input features.
+
+## Model Performance
+
+The selected model is **XGBoost Classifier**.
+
+| Metric | Test Performance |
+|---|---:|
+| Accuracy | 97.73% |
+| Precision | 64.41% |
+| Recall | 74.51% |
+| F1-score | 69.09% |
+| ROC-AUC | 0.9623 |
+| Average Precision | 0.7578 |
+
+The selected decision threshold is **0.70**.
+
+The model achieved a recall of approximately 74.51%, meaning it identified about three-quarters of the actual failure cases in the test set.
+
+## Explainable AI
+
+SHAP (SHapley Additive exPlanations) is integrated to improve model interpretability.
+
+The dashboard provides:
+- Global feature importance.
+- Local explanations for individual predictions.
+- Positive and negative feature contributions.
+
+The most influential features in the trained model include rotational speed, torque, and tool wear. These importance scores describe model behavior and do not establish causal relationships.
+
+## Interactive Dashboard
+
+The Streamlit application provides:
+
+- Machine operating parameter input.
+- Failure probability estimation.
+- Risk-level assessment.
+- Temperature and mechanical sensor monitoring.
+- Tool wear analysis.
+- Model performance visualization.
+- SHAP-based explanations.
+- Maintenance recommendations.
+- Prediction history.
+- CSV export.
+- PDF report generation.
+
+## Technologies Used
+
+**Programming:** Python
+
+**Machine Learning:** Scikit-learn, XGBoost
+
+**Explainable AI:** SHAP
+
+**Data Processing:** Pandas, NumPy
+
+**Visualization:** Matplotlib, Seaborn, Plotly
+
+**Dashboard:** Streamlit
+
+**Reporting:** ReportLab
+
+**Model Persistence:** Joblib
+
+## Project Structure
+
+```text
+predictive-maintenance-ai/
+│
+├── app/
+│   ├── streamlit_app.py
+│   └── streamlit_app_backup.py
+│
+├── data/
+│   ├── raw/
+│   │   └── ai4i2020.csv
+│   └── processed/
+│       ├── X_train.pkl
+│       ├── X_val.pkl
+│       ├── X_test.pkl
+│       ├── y_train.pkl
+│       ├── y_val.pkl
+│       └── y_test.pkl
+│
+├── models/
+│   ├── best_model.pkl
+│   ├── model_config.pkl
+│   └── preprocessor.pkl
+│
+├── notebooks/
+│   └── 01_data_exploration.py
+│
+├── results/
+│   ├── correlation_matrix.png
+│   ├── failure_distribution.png
+│   └── operating_conditions.png
+│
+├── src/
+│   ├── 02_data_preprocessing.py
+│   └── 03_model_training.py
+│
+├── requirements.txt
+└── README.md
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd predictive-maintenance-ai
+```
+
+Create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run the Dashboard
+
+Launch the Streamlit application:
+
+```bash
+streamlit run app/streamlit_app.py
+```
+
+Open the local URL displayed in your terminal.
+
+## Future Improvements
+
+- Real-time sensor data integration.
+- Time-series-based failure prediction.
+- Advanced anomaly detection.
+- Model monitoring and drift detection.
+- Deployment through a cloud platform.
+- Validation using real industrial operating data.
+
+## Project Scope and Limitations
+
+This project is an educational and technical demonstration of an end-to-end predictive maintenance workflow. Its results are based on a synthetic benchmark dataset and should not be interpreted as evidence of performance on real industrial equipment.
+
+The system is not intended to replace industrial safety procedures or validated maintenance systems.
+
+---
+
+**Developed as an AI and Machine Learning engineering portfolio project.**
