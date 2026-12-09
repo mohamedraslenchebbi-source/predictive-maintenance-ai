@@ -58,6 +58,23 @@ flowchart TD
 - Prediction history and CSV export.
 - Automated PDF analysis reports.
 
+## ⭐ Project Highlights
+
+| Metric | Test Performance |
+|---|---:|
+| Accuracy | **97.73%** |
+| Precision | **64.41%** |
+| Recall | **74.51%** |
+| F1-Score | **69.09%** |
+| ROC-AUC | **0.962** |
+| Average Precision | **0.758** |
+
+**Key achievements:**
+- XGBoost selected after comparing three machine learning algorithms.
+- Optimized decision threshold of 0.70.
+- SHAP-based model interpretability.
+- Interactive dashboard with failure risk prediction and maintenance recommendations.
+
 ## Dataset
 
 **AI4I 2020 Predictive Maintenance Dataset**
