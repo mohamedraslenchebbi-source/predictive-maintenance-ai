@@ -10,11 +10,11 @@ An end-to-end Machine Learning project designed to predict potential industrial 
 ---
 ### 📈 Model Performance
 
-**Evaluation Metrics & Confusion Matrix**
+**Evaluation Metrics , Confusion Matrix & ROC**
 
 ![Model Performance Metrics](assets/model-performance-metrics.png)
 
-**ROC & Precision-Recall Curves**
+**Precision-Recall Curves**
 
 ![Model Performance Curves](assets/model-performance-curves.png)
 ---
